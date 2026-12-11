@@ -1,0 +1,13 @@
+{
+  "stats": {
+    "startTime": "2026-12-06T18:28:48.440Z",
+    "duration": 27182.605,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "counts": {},
+  "items": [],
+  "setupErrors": []
+}
