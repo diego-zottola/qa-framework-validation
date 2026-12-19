@@ -1,0 +1,287 @@
+[
+  {
+    "suite": "smoke",
+    "runId": "50333053299",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-18T16:02:38.596Z",
+    "finishedAt": "2026-12-18T16:03:09.049Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/50333053299",
+    "dir": "runs/smoke/50333053299-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "50097678724",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-17T16:13:43.140Z",
+    "finishedAt": "2026-12-17T16:14:11.697Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/50097678724",
+    "dir": "runs/smoke/50097678724-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "49888166424",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-16T19:47:10.795Z",
+    "finishedAt": "2026-12-16T19:47:39.483Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/49888166424",
+    "dir": "runs/smoke/49888166424-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "49719751024",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-16T04:38:54.814Z",
+    "finishedAt": "2026-12-16T04:39:19.433Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/49719751024",
+    "dir": "runs/smoke/49719751024-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "49486281543",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-15T07:16:21.091Z",
+    "finishedAt": "2026-12-15T07:16:47.134Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/49486281543",
+    "dir": "runs/smoke/49486281543-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "49192206310",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-14T01:32:10.169Z",
+    "finishedAt": "2026-12-14T01:32:36.280Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/49192206310",
+    "dir": "runs/smoke/49192206310-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "49052673351",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-13T01:45:43.957Z",
+    "finishedAt": "2026-12-13T01:46:12.384Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/49052673351",
+    "dir": "runs/smoke/49052673351-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "48922429102",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-12T03:00:40.244Z",
+    "finishedAt": "2026-12-12T03:01:08.357Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/48922429102",
+    "dir": "runs/smoke/48922429102-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "48702359637",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-11T03:00:35.750Z",
+    "finishedAt": "2026-12-11T03:01:03.711Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/48702359637",
+    "dir": "runs/smoke/48702359637-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "48440413717",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-10T00:32:52.664Z",
+    "finishedAt": "2026-12-10T00:33:17.266Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/48440413717",
+    "dir": "runs/smoke/48440413717-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "48167826550",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-08T21:41:44.986Z",
+    "finishedAt": "2026-12-08T21:42:13.533Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/48167826550",
+    "dir": "runs/smoke/48167826550-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "47944888639",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-07T23:30:41.070Z",
+    "finishedAt": "2026-12-07T23:31:07.032Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/47944888639",
+    "dir": "runs/smoke/47944888639-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "47685338746",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-06T18:28:48.440Z",
+    "finishedAt": "2026-12-06T18:29:15.622Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/47685338746",
+    "dir": "runs/smoke/47685338746-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "47554552811",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-05T18:36:13.978Z",
+    "finishedAt": "2026-12-05T18:36:43.123Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/47554552811",
+    "dir": "runs/smoke/47554552811-1"
+  },
+  {
+    "suite": "smoke",
+    "runId": "47399704482",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2026-12-04T18:38:49.064Z",
+    "finishedAt": "2026-12-04T18:39:16.779Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/47399704482",
+    "dir": "runs/smoke/47399704482-1"
+  }
+]
