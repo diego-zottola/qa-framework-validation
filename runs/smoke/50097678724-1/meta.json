@@ -1,0 +1,18 @@
+{
+  "suite": "smoke",
+  "runId": "50097678724",
+  "attempt": "1",
+  "sha": "50f9c9e",
+  "branch": "main",
+  "event": "schedule",
+  "startedAt": "2026-12-17T16:13:43.140Z",
+  "finishedAt": "2026-12-17T16:14:11.697Z",
+  "counts": {
+    "passed": 9,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0
+  },
+  "status": "passed",
+  "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/50097678724"
+}
