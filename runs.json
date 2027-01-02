@@ -1,6 +1,25 @@
 [
   {
     "suite": "smoke",
+    "runId": "53326631020",
+    "attempt": "1",
+    "sha": "50f9c9e",
+    "branch": "main",
+    "event": "schedule",
+    "startedAt": "2027-01-02T16:44:57.871Z",
+    "finishedAt": "2027-01-02T16:45:23.320Z",
+    "counts": {
+      "passed": 9,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0
+    },
+    "status": "passed",
+    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/53326631020",
+    "dir": "runs/smoke/53326631020-1"
+  },
+  {
+    "suite": "smoke",
     "runId": "53176265540",
     "attempt": "1",
     "sha": "50f9c9e",
@@ -264,24 +283,5 @@
     "status": "passed",
     "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/50503994957",
     "dir": "runs/smoke/50503994957-1"
-  },
-  {
-    "suite": "smoke",
-    "runId": "50333053299",
-    "attempt": "1",
-    "sha": "50f9c9e",
-    "branch": "main",
-    "event": "schedule",
-    "startedAt": "2026-12-18T16:02:38.596Z",
-    "finishedAt": "2026-12-18T16:03:09.049Z",
-    "counts": {
-      "passed": 9,
-      "failed": 0,
-      "flaky": 0,
-      "skipped": 0
-    },
-    "status": "passed",
-    "runUrl": "https://github.com/diego-zottola/qa-framework-validation/actions/runs/50333053299",
-    "dir": "runs/smoke/50333053299-1"
   }
 ]
